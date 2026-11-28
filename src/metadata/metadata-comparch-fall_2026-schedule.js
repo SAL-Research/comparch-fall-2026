@@ -627,14 +627,38 @@ module.exports = {
           lectures: [
             { 
               title: "Parallel Execution across CPU and Memory", 
-              pptx: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/giray-comparch-2026-fall-l16-parallel_execution_across_CPU_and_memory-before_lecture.pptx', 
-              pdf: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/giray-comparch-2026-fall-l16-parallel_execution_across_CPU_and_memory-before_lecture.pdf',
-              optional_readings: ['ebcioglu1997daisy'] 
+              pptx: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/giray-comparch-2026-fall-l16-parallel_execution_across_CPU_and_memory-after_lecture.pptx', 
+              pdf: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/giray-comparch-2026-fall-l16-parallel_execution_across_CPU_and_memory-after_lecture.pdf',
+              required_readings: [
+                { key: 'hennessy2012computer', part: 'Chapter 3.7' },
+                { key: 'hennessy2012computer', part: 'Chapter 3.10' },
+                { key: 'hennessy2012computer', part: 'Appendix H' },
+                'amdahl1967validity'
+              ],
+              optional_readings: [
+                'ebcioglu1997daisy',
+                'flynn1966very',
+                'smith1995microarchitecture',
+                'dennis1975preliminary',
+                'gurd1985manchester',
+                'fisher1983very',
+                'dehnert2003transmeta',
+                'boggs2015denver',
+                'glew1998mlp',
+                'kroft1981lockup',
+                'qureshi2006case',
+                'mutlu2003runahead'
+              ]
             }
           ],
+        },
+        {
+          date: 'Nov 28',
+          video: 'TBA',
+          note: 'Saturday, no lecture',
           events: [
             { type: 'assigned', hw: 'hw3' },
-          ]
+          ],
         },
       ],
     },
@@ -645,8 +669,25 @@ module.exports = {
           date: 'Nov 30',
           video: 'TBA',
           lectures: [
-            { title: 'Processing Near and Using Memory', pptx: 'TBA', pdf: 'TBA'},
-            { title: 'Processing Near and Using Flash Memory', pptx: 'TBA', pdf: 'TBA'},
+            {
+              title: 'Cache Coherence',
+              pptx: 'TBA',
+              pdf: 'TBA',
+              required_readings: [
+                { key: 'hennessy2012computer', part: 'Chapter 5.2' },
+                { key: 'hennessy2012computer', part: 'Chapter 5.4' },
+                'papamarcos1984low'
+              ],
+              optional_readings: [
+                'censier1978new',
+                'goodman1983using',
+                'martin2003token',
+                'loughlin2022moesi',
+                'boroumand2016lazypim',
+                'boroumand2019conda'
+              ]
+            },
+            { title: 'Memory-Centric Computation', pptx: 'TBA', pdf: 'TBA'},
           ],
         },
         {
@@ -678,9 +719,16 @@ module.exports = {
             // { title: 'Interrupts and Polling', pptx: 'TBA', pdf: 'TBA'},  // interrupts covered in L6b
           ],
           events: [
-            { type: 'due', hw: 'hw3' },
             { type: 'release', hw: 'hw4' },
           ]
+        },
+        {
+          date: 'Dec 13',
+          video: 'TBA',
+          note: 'Sunday, no lecture (deadline 23:59)',
+          events: [
+            { type: 'due', hw: 'hw3' },
+          ],
         },
       ],
     },

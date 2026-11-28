@@ -2555,5 +2555,195 @@ module.exports = {
       ],
     },
 
+    // ---- L16 (Parallel Execution across CPU and Memory) and L17a (Cache Coherence)
+    {
+      key: 'flynn1966very',
+      title: 'Very High-Speed Computing Systems',
+      authors: [
+        { firstname: 'Michael J.', lastname: 'Flynn' },
+      ],
+      year: 1966,
+      venue: 'Proceedings of the IEEE, vol. 54, no. 12',
+      type: 'journal',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'link', url: 'https://doi.org/10.1109/PROC.1966.5273' }] },
+      ],
+    },
+    {
+      key: 'fisher1983very',
+      title: 'Very Long Instruction Word Architectures and the ELI-512',
+      authors: [
+        { firstname: 'Joseph A.', lastname: 'Fisher' },
+      ],
+      year: 1983,
+      venue: 'International Symposium on Computer Architecture (ISCA)',
+      type: 'conference',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'link', url: 'https://doi.org/10.1145/800046.801649' }] },
+      ],
+    },
+    {
+      key: 'dehnert2003transmeta',
+      title: 'The Transmeta Code Morphing Software: Using Speculation, Recovery, and Adaptive Retranslation to Address Real-Life Challenges',
+      authors: [
+        { firstname: 'James C.', lastname: 'Dehnert' },
+        { firstname: 'Brian K.', lastname: 'Grant' },
+        { firstname: 'John P.', lastname: 'Banning' },
+        { firstname: 'Richard', lastname: 'Johnson' },
+        { firstname: 'Thomas', lastname: 'Kistler' },
+        { firstname: 'Alexander', lastname: 'Klaiber' },
+        { firstname: 'Jim', lastname: 'Mattson' },
+      ],
+      year: 2003,
+      venue: 'International Symposium on Code Generation and Optimization (CGO)',
+      type: 'conference',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'link', url: 'https://doi.org/10.1109/CGO.2003.1191529' }] },
+      ],
+    },
+    {
+      key: 'boggs2015denver',
+      title: 'Denver: NVIDIA\'s First 64-bit ARM Processor',
+      authors: [
+        { firstname: 'Darrell', lastname: 'Boggs' },
+        { firstname: 'Gary', lastname: 'Brown' },
+        { firstname: 'Nathan', lastname: 'Tuck' },
+        { firstname: 'K. S.', lastname: 'Venkatraman' },
+      ],
+      year: 2015,
+      venue: 'IEEE Micro, vol. 35, no. 2',
+      type: 'journal',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'pdf', url: 'https://safari.ethz.ch/digitaltechnik/spring2021/lib/exe/fetch.php?media=boggs_ieeemicro_2015.pdf' }, { fileformat: 'link', url: 'https://doi.org/10.1109/MM.2015.12' }] },
+      ],
+    },
+    {
+      key: 'glew1998mlp',
+      title: 'MLP yes! ILP no!',
+      authors: [
+        { firstname: 'Andrew', lastname: 'Glew' },
+      ],
+      year: 1998,
+      venue: 'ASPLOS Wild and Crazy Ideas Session',
+      type: 'talk',
+      resources: [
+
+      ],
+    },
+    {
+      key: 'kroft1981lockup',
+      title: 'Lockup-Free Instruction Fetch/Prefetch Cache Organization',
+      authors: [
+        { firstname: 'David', lastname: 'Kroft' },
+      ],
+      year: 1981,
+      venue: 'International Symposium on Computer Architecture (ISCA)',
+      type: 'conference',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'link', url: 'https://doi.org/10.1145/285930.285979' }] },
+      ],
+    },
+    {
+      key: 'papamarcos1984low',
+      title: 'A Low-Overhead Coherence Solution for Multiprocessors with Private Cache Memories',
+      authors: [
+        { firstname: 'Mark S.', lastname: 'Papamarcos' },
+        { firstname: 'Janak H.', lastname: 'Patel' },
+      ],
+      year: 1984,
+      venue: 'International Symposium on Computer Architecture (ISCA)',
+      type: 'conference',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'link', url: 'https://doi.org/10.1145/800015.808204' }] },
+      ],
+    },
+    {
+      key: 'censier1978new',
+      title: 'A New Solution to Coherence Problems in Multicache Systems',
+      authors: [
+        { firstname: 'Lucien M.', lastname: 'Censier' },
+        { firstname: 'Paul', lastname: 'Feautrier' },
+      ],
+      year: 1978,
+      venue: 'IEEE Transactions on Computers, vol. C-27, no. 12',
+      type: 'journal',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'link', url: 'https://doi.org/10.1109/TC.1978.1675013' }] },
+      ],
+    },
+    {
+      key: 'goodman1983using',
+      title: 'Using Cache Memory to Reduce Processor-Memory Traffic',
+      authors: [
+        { firstname: 'James R.', lastname: 'Goodman' },
+      ],
+      year: 1983,
+      venue: 'International Symposium on Computer Architecture (ISCA)',
+      type: 'conference',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'link', url: 'https://doi.org/10.1145/800046.801647' }] },
+      ],
+    },
+    {
+      key: 'martin2003token',
+      title: 'Token Coherence: Decoupling Performance and Correctness',
+      authors: [
+        { firstname: 'Milo M. K.', lastname: 'Martin' },
+        { firstname: 'Mark D.', lastname: 'Hill' },
+        { firstname: 'David A.', lastname: 'Wood' },
+      ],
+      year: 2003,
+      venue: 'International Symposium on Computer Architecture (ISCA)',
+      type: 'conference',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'link', url: 'https://doi.org/10.1145/859618.859640' }] },
+      ],
+    },
+    {
+      key: 'boroumand2016lazypim',
+      title: 'LazyPIM: An Efficient Cache Coherence Mechanism for Processing-in-Memory',
+      authors: [
+        { firstname: 'Amirali', lastname: 'Boroumand' },
+        { firstname: 'Saugata', lastname: 'Ghose' },
+        { firstname: 'Minesh', lastname: 'Patel' },
+        { firstname: 'Hasan', lastname: 'Hassan' },
+        { firstname: 'Brandon', lastname: 'Lucia' },
+        { firstname: 'Kevin', lastname: 'Hsieh' },
+        { firstname: 'Krishna T.', lastname: 'Malladi' },
+        { firstname: 'Hongzhong', lastname: 'Zheng' },
+        { firstname: 'Onur', lastname: 'Mutlu' },
+      ],
+      year: 2016,
+      venue: 'IEEE Computer Architecture Letters (CAL)',
+      type: 'journal',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'pdf', url: 'https://people.inf.ethz.ch/omutlu/pub/LazyPIM-coherence-for-processing-in-memory_ieee-cal16.pdf' }, { fileformat: 'link', url: 'https://doi.org/10.1109/LCA.2016.2577557' }] },
+      ],
+    },
+    {
+      key: 'boroumand2019conda',
+      title: 'CoNDA: Efficient Cache Coherence Support for Near-Data Accelerators',
+      authors: [
+        { firstname: 'Amirali', lastname: 'Boroumand' },
+        { firstname: 'Saugata', lastname: 'Ghose' },
+        { firstname: 'Minesh', lastname: 'Patel' },
+        { firstname: 'Hasan', lastname: 'Hassan' },
+        { firstname: 'Brandon', lastname: 'Lucia' },
+        { firstname: 'Rachata', lastname: 'Ausavarungnirun' },
+        { firstname: 'Kevin', lastname: 'Hsieh' },
+        { firstname: 'Nastaran', lastname: 'Hajinazar' },
+        { firstname: 'Krishna T.', lastname: 'Malladi' },
+        { firstname: 'Hongzhong', lastname: 'Zheng' },
+        { firstname: 'Onur', lastname: 'Mutlu' },
+      ],
+      year: 2019,
+      venue: 'International Symposium on Computer Architecture (ISCA)',
+      type: 'conference',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'pdf', url: 'https://people.inf.ethz.ch/omutlu/pub/CONDA-coherence-for-near-data-accelerators_isca19.pdf' }, { fileformat: 'link', url: 'https://doi.org/10.1145/3307650.3322266' }] },
+        { resourcename: 'Presentation', links: [{ fileformat: 'pptx', url: 'https://people.inf.ethz.ch/omutlu/pub/CONDA-coherence-for-near-data-accelerators_isca19-talk.pptx' }, { fileformat: 'pdf', url: 'https://people.inf.ethz.ch/omutlu/pub/CONDA-coherence-for-near-data-accelerators_isca19-talk.pdf' }] },
+      ],
+    },
+
   ],
 };
