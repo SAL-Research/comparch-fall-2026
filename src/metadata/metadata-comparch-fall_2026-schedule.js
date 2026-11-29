@@ -718,9 +718,6 @@ module.exports = {
             { title: 'On-Chip Networks', pptx: 'TBA', pdf: 'TBA'},
             // { title: 'Interrupts and Polling', pptx: 'TBA', pdf: 'TBA'},  // interrupts covered in L6b
           ],
-          events: [
-            { type: 'release', hw: 'hw4' },
-          ]
         },
         {
           date: 'Dec 13',
@@ -742,6 +739,9 @@ module.exports = {
             { title: 'Accelerators, Systolic Arrays', pptx: 'TBA', pdf: 'TBA'},
             { title: 'Neural Networks and LLM Accelerators', pptx: 'TBA', pdf: 'TBA'},
             // { title: 'Neuromorphic Computation', pptx: 'TBA', pdf: 'TBA'},
+          ],
+          events: [
+            { type: 'assigned', hw: 'hw4' },
           ],
         },
         {
