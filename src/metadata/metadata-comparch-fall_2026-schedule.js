@@ -663,7 +663,7 @@ module.exports = {
       ],
     },
     {
-      theme: 'Memory-Centric Computation',
+      theme: 'Parallelism across CPU and Memory',
       days: [
         {
           date: 'Nov 30',
@@ -699,7 +699,7 @@ module.exports = {
       ],
     },
     {
-      theme: 'Parallelism, Heterogeneity, and GPUs',
+      theme: 'Data-Centric Computation',
       days: [
         {
           date: 'Dec 7',

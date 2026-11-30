@@ -2571,6 +2571,7 @@ module.exports = {
     },
     {
       key: 'fisher1983very',
+      bonus: true,  // eligible for the bonus HW (paper reviews)
       title: 'Very Long Instruction Word Architectures and the ELI-512',
       authors: [
         { firstname: 'Joseph A.', lastname: 'Fisher' },
@@ -2579,7 +2580,7 @@ module.exports = {
       venue: 'International Symposium on Computer Architecture (ISCA)',
       type: 'conference',
       resources: [
-        { resourcename: 'Paper', links: [{ fileformat: 'link', url: 'https://doi.org/10.1145/800046.801649' }] },
+        { resourcename: 'Paper', links: [{ fileformat: 'pdf', url: 'https://www.csd.uoc.gr/~hy425/2002s/vliw-eli512.pdf' }, { fileformat: 'link', url: 'https://doi.org/10.1145/800046.801649' }] },
       ],
     },
     {
@@ -2603,6 +2604,7 @@ module.exports = {
     },
     {
       key: 'boggs2015denver',
+      bonus: true,  // eligible for the bonus HW (paper reviews)
       title: 'Denver: NVIDIA\'s First 64-bit ARM Processor',
       authors: [
         { firstname: 'Darrell', lastname: 'Boggs' },
@@ -2632,6 +2634,7 @@ module.exports = {
     },
     {
       key: 'kroft1981lockup',
+      bonus: true,  // eligible for the bonus HW (paper reviews)
       title: 'Lockup-Free Instruction Fetch/Prefetch Cache Organization',
       authors: [
         { firstname: 'David', lastname: 'Kroft' },
@@ -2640,11 +2643,12 @@ module.exports = {
       venue: 'International Symposium on Computer Architecture (ISCA)',
       type: 'conference',
       resources: [
-        { resourcename: 'Paper', links: [{ fileformat: 'link', url: 'https://doi.org/10.1145/285930.285979' }] },
+        { resourcename: 'Paper', links: [{ fileformat: 'pdf', url: 'https://www.cs.auckland.ac.nz/courses/compsci703s1c/resources/Kroft.pdf' }, { fileformat: 'link', url: 'https://doi.org/10.1145/285930.285979' }] },
       ],
     },
     {
       key: 'papamarcos1984low',
+      bonus: true,  // eligible for the bonus HW (paper reviews)
       title: 'A Low-Overhead Coherence Solution for Multiprocessors with Private Cache Memories',
       authors: [
         { firstname: 'Mark S.', lastname: 'Papamarcos' },
@@ -2654,7 +2658,7 @@ module.exports = {
       venue: 'International Symposium on Computer Architecture (ISCA)',
       type: 'conference',
       resources: [
-        { resourcename: 'Paper', links: [{ fileformat: 'link', url: 'https://doi.org/10.1145/800015.808204' }] },
+        { resourcename: 'Paper', links: [{ fileformat: 'pdf', url: 'https://www.csl.cornell.edu/courses/ece5750/papamarcos.isca84.pdf' }, { fileformat: 'link', url: 'https://doi.org/10.1145/800015.808204' }] },
       ],
     },
     {
@@ -2673,6 +2677,7 @@ module.exports = {
     },
     {
       key: 'goodman1983using',
+      bonus: true,  // eligible for the bonus HW (paper reviews)
       title: 'Using Cache Memory to Reduce Processor-Memory Traffic',
       authors: [
         { firstname: 'James R.', lastname: 'Goodman' },
@@ -2681,11 +2686,12 @@ module.exports = {
       venue: 'International Symposium on Computer Architecture (ISCA)',
       type: 'conference',
       resources: [
-        { resourcename: 'Paper', links: [{ fileformat: 'link', url: 'https://doi.org/10.1145/800046.801647' }] },
+        { resourcename: 'Paper', links: [{ fileformat: 'pdf', url: 'https://www.csl.cornell.edu/courses/ece5750/goodman.isca83.pdf' }, { fileformat: 'link', url: 'https://doi.org/10.1145/800046.801647' }] },
       ],
     },
     {
       key: 'martin2003token',
+      bonus: true,  // eligible for the bonus HW (paper reviews)
       title: 'Token Coherence: Decoupling Performance and Correctness',
       authors: [
         { firstname: 'Milo M. K.', lastname: 'Martin' },
@@ -2696,7 +2702,7 @@ module.exports = {
       venue: 'International Symposium on Computer Architecture (ISCA)',
       type: 'conference',
       resources: [
-        { resourcename: 'Paper', links: [{ fileformat: 'link', url: 'https://doi.org/10.1145/859618.859640' }] },
+        { resourcename: 'Paper', links: [{ fileformat: 'pdf', url: 'https://acg.cis.upenn.edu/milom/papers/isca03_token_coherence.pdf' }, { fileformat: 'link', url: 'https://doi.org/10.1145/859618.859640' }] },
       ],
     },
     {
@@ -2722,6 +2728,7 @@ module.exports = {
     },
     {
       key: 'boroumand2019conda',
+      bonus: true,  // eligible for the bonus HW (paper reviews)
       title: 'CoNDA: Efficient Cache Coherence Support for Near-Data Accelerators',
       authors: [
         { firstname: 'Amirali', lastname: 'Boroumand' },
