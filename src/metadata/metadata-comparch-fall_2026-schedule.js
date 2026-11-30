@@ -686,15 +686,14 @@ module.exports = {
                 'boroumand2016lazypim',
                 'boroumand2019conda'
               ]
-            },
-            { title: 'Memory-Centric Computation', pptx: 'TBA', pdf: 'TBA'},
+            }          
           ],
         },
         {
           date: 'Dec 3',
           video: 'TBA',
           lectures: [
-            { title: 'Memory Centric Computing', note: 'guest lecture by Geraldo F. de Oliveira Jr., Huawei Zurich', pptx: 'TBA', pdf: 'TBA'},
+            { title: 'Single-Instruction Multiple-Data (SIMD)', pptx: 'TBA', pdf: 'TBA'},
           ],
         },
       ],
@@ -706,16 +705,16 @@ module.exports = {
           date: 'Dec 7',
           video: 'TBA',
           lectures: [
-            { title: 'Memory Consistency', pptx: 'TBA', pdf: 'TBA'},
-            
+            { title: 'Memory Centric Computing', note: 'guest lecture by Geraldo F. de Oliveira Jr., Huawei Zurich', pptx: 'TBA', pdf: 'TBA'},
           ],
         },
         {
           date: 'Dec 10',
           video: 'TBA',
           lectures: [
-            { title: 'GPU Architecture and Predicated Execution', pptx: 'TBA', pdf: 'TBA'},
-            { title: 'On-Chip Networks', pptx: 'TBA', pdf: 'TBA'},
+            {title: 'TBA', pptx: 'TBA', pdf: 'TBA'}
+            // { title: 'GPU Architecture and Predicated Execution', pptx: 'TBA', pdf: 'TBA'},
+            // { title: 'On-Chip Networks', pptx: 'TBA', pdf: 'TBA'},
             // { title: 'Interrupts and Polling', pptx: 'TBA', pdf: 'TBA'},  // interrupts covered in L6b
           ],
         },
@@ -736,8 +735,9 @@ module.exports = {
           date: 'Dec 14',
           video: 'TBA',
           lectures: [
-            { title: 'Accelerators, Systolic Arrays', pptx: 'TBA', pdf: 'TBA'},
-            { title: 'Neural Networks and LLM Accelerators', pptx: 'TBA', pdf: 'TBA'},
+            {title: 'TBA', pptx: 'TBA', pdf: 'TBA'}
+            // { title: 'Accelerators, Systolic Arrays', pptx: 'TBA', pdf: 'TBA'},
+            // { title: 'Neural Networks and LLM Accelerators', pptx: 'TBA', pdf: 'TBA'},
             // { title: 'Neuromorphic Computation', pptx: 'TBA', pdf: 'TBA'},
           ],
           events: [
@@ -748,8 +748,9 @@ module.exports = {
           date: 'Dec 17',
           video: 'TBA',
           lectures: [
-            { title: 'Architecture Solutions to Bioinformatics Workloads', pptx: 'TBA', pdf: 'TBA'},
-            { title: 'Graph Accelerators', pptx: 'TBA', pdf: 'TBA'},
+            {title: 'TBA', pptx: 'TBA', pdf: 'TBA'}
+            // { title: 'Architecture Solutions to Bioinformatics Workloads', pptx: 'TBA', pdf: 'TBA'},
+            // { title: 'Graph Accelerators', pptx: 'TBA', pdf: 'TBA'},
             // { title: 'Agent-based Simulations', pptx: 'TBA', pdf: 'TBA'},
           ],
         },
@@ -770,8 +771,15 @@ module.exports = {
           video: 'TBA',
           note: 'Sunday, no lecture (deadline 23:59)',
           events: [
-            { type: 'due', hw: 'bonus1' },
             { type: 'due', hw: 'hw4' },
+          ],
+        },
+        {
+          date: 'Jan 3',
+          video: 'TBA',
+          note: 'Sunday, no lecture (deadline 23:59)',
+          events: [
+            { type: 'due', hw: 'bonus1' },
             { type: 'note', icon: 'clock', text: 'Late Submission Cut-Off for All HWs' },
           ],
         },
