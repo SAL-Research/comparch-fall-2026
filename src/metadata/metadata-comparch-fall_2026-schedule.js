@@ -671,8 +671,8 @@ module.exports = {
           lectures: [
             {
               title: 'Cache Coherence',
-              pptx: 'TBA',
-              pdf: 'TBA',
+              pptx: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/giray-comparch-2026-fall-l17-cache_coherence-after_lecture.pptx',
+              pdf: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/giray-comparch-2026-fall-l17-cache_coherence-after_lecture.pdf',
               required_readings: [
                 { key: 'hennessy2012computer', part: 'Chapter 5.2' },
                 { key: 'hennessy2012computer', part: 'Chapter 5.4' },
