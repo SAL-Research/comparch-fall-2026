@@ -684,7 +684,8 @@ module.exports = {
                 'martin2003token',
                 'loughlin2022moesi',
                 'boroumand2016lazypim',
-                'boroumand2019conda'
+                'boroumand2019conda',
+                { key: 'sorin2011primer', part: 'Section 8.2' }
               ]
             }          
           ],

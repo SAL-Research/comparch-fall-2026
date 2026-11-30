@@ -2751,6 +2751,22 @@ module.exports = {
         { resourcename: 'Presentation', links: [{ fileformat: 'pptx', url: 'https://people.inf.ethz.ch/omutlu/pub/CONDA-coherence-for-near-data-accelerators_isca19-talk.pptx' }, { fileformat: 'pdf', url: 'https://people.inf.ethz.ch/omutlu/pub/CONDA-coherence-for-near-data-accelerators_isca19-talk.pdf' }] },
       ],
     },
+    {
+      key: 'sorin2011primer',
+      title: 'A Primer on Memory Consistency and Cache Coherence',
+      authors: [
+        { firstname: 'Daniel J.', lastname: 'Sorin' },
+        { firstname: 'Mark D.', lastname: 'Hill' },
+        { firstname: 'David A.', lastname: 'Wood' },
+      ],
+      year: 2011,
+      venue: 'Synthesis Lectures on Computer Architecture, Morgan & Claypool',
+      type: 'book',
+      resources: [
+        { resourcename: 'Excerpt (Section 8.2: Baseline Directory System)', links: [{ fileformat: 'pdf', url: 'https://www.gem5.org/_pages/static/external/Sorin_et-al_Excerpt_8.2.pdf' }] },
+        { resourcename: 'Book', links: [{ fileformat: 'link', url: 'https://doi.org/10.2200/S00346ED1V01Y201104CAC016' }] },
+      ],
+    },
 
   ],
 };
