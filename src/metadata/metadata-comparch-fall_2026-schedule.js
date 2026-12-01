@@ -692,9 +692,13 @@ module.exports = {
         },
         {
           date: 'Dec 3',
-          video: 'TBA',
+          video: 'https://youtube.com/live/g6wFJGDwsLc',
           lectures: [
-            { title: 'Single-Instruction Multiple-Data (SIMD)', pptx: 'TBA', pdf: 'TBA'},
+            { 
+              title: 'Single-Instruction Multiple-Data (SIMD)', 
+              pptx: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/giray-comparch-2026-fall-l18-simd-before_lecture.pptx', 
+              pdf: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/giray-comparch-2026-fall-l18-simd-before_lecture.pdf'
+            },
           ],
         },
       ],
