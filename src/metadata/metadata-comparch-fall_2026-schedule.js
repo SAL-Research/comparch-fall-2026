@@ -697,7 +697,25 @@ module.exports = {
             { 
               title: 'Single-Instruction Multiple-Data (SIMD)', 
               pptx: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/giray-comparch-2026-fall-l18-simd-after_lecture.pptx', 
-              pdf: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/giray-comparch-2026-fall-l18-simd-after_lecture.pdf'
+              pdf: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/giray-comparch-2026-fall-l18-simd-after_lecture.pdf',
+              required_readings: [
+                { key: 'hennessy2012computer', part: 'Chapter 4.1' },
+                { key: 'hennessy2012computer', part: 'Chapter 4.2' },
+                { key: 'hennessy2012computer', part: 'Chapter 4.3' },
+                'russell1978cray'
+              ],
+              optional_readings: [
+                'flynn1966very',
+                'peleg1996mmx',
+                'rau1991pseudo',
+                'zhang2000permutation',
+                'akin2015data',
+                { key: 'hennessy2012computer', part: 'Chapter 4.4' },
+                { key: 'hennessy2012computer', part: 'Chapter 4.5' },
+                'lindholm2008nvidia',
+                'owens2007survey',
+                'lattner2004llvm'
+              ]
             },
           ],
         },

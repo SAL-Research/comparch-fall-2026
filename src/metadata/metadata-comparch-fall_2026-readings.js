@@ -2768,5 +2768,129 @@ module.exports = {
       ],
     },
 
+    // ---- L18 (SIMD Architectures)
+    {
+      key: 'russell1978cray',
+      title: 'The CRAY-1 Computer System',
+      authors: [
+        { firstname: 'Richard M.', lastname: 'Russell' },
+      ],
+      year: 1978,
+      venue: 'Communications of the ACM, vol. 21, no. 1',
+      type: 'journal',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'pdf', url: 'https://www.cs.auckland.ac.nz/courses/compsci703s1c/resources/Russell.pdf' }, { fileformat: 'link', url: 'https://doi.org/10.1145/359327.359336' }] },
+      ],
+    },
+    {
+      key: 'peleg1996mmx',
+      title: 'MMX Technology Extension to the Intel Architecture',
+      authors: [
+        { firstname: 'Alex', lastname: 'Peleg' },
+        { firstname: 'Uri', lastname: 'Weiser' },
+      ],
+      year: 1996,
+      venue: 'IEEE Micro, vol. 16, no. 4',
+      type: 'journal',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'link', url: 'https://doi.org/10.1109/40.526924' }] },
+      ],
+    },
+    {
+      key: 'rau1991pseudo',
+      title: 'Pseudo-Randomly Interleaved Memory',
+      authors: [
+        { firstname: 'B. Ramakrishna', lastname: 'Rau' },
+      ],
+      year: 1991,
+      venue: 'International Symposium on Computer Architecture (ISCA)',
+      type: 'conference',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'link', url: 'https://doi.org/10.1145/115952.115961' }] },
+      ],
+    },
+    {
+      key: 'zhang2000permutation',
+      bonus: true,  // eligible for the bonus HW (paper reviews)
+      title: 'A Permutation-Based Page Interleaving Scheme to Reduce Row-Buffer Conflicts and Exploit Data Locality',
+      authors: [
+        { firstname: 'Zhao', lastname: 'Zhang' },
+        { firstname: 'Zhichun', lastname: 'Zhu' },
+        { firstname: 'Xiaodong', lastname: 'Zhang' },
+      ],
+      year: 2000,
+      venue: 'International Symposium on Microarchitecture (MICRO)',
+      type: 'conference',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'pdf', url: 'https://home.engineering.iastate.edu/zzhang/publications/tr00-micro-interleave.pdf' }, { fileformat: 'link', url: 'https://doi.org/10.1145/360128.360134' }] },
+      ],
+    },
+    {
+      key: 'akin2015data',
+      bonus: true,  // eligible for the bonus HW (paper reviews)
+      title: 'Data Reorganization in Memory Using 3D-Stacked DRAM',
+      authors: [
+        { firstname: 'Berkin', lastname: 'Akin' },
+        { firstname: 'Franz', lastname: 'Franchetti' },
+        { firstname: 'James C.', lastname: 'Hoe' },
+      ],
+      year: 2015,
+      venue: 'International Symposium on Computer Architecture (ISCA)',
+      type: 'conference',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'pdf', url: 'https://spiral.ece.cmu.edu/pub-spiral/pubfile/isca15-akin_255.pdf' }, { fileformat: 'link', url: 'https://doi.org/10.1145/2749469.2750397' }] },
+      ],
+    },
+    {
+      key: 'lindholm2008nvidia',
+      title: 'NVIDIA Tesla: A Unified Graphics and Computing Architecture',
+      authors: [
+        { firstname: 'Erik', lastname: 'Lindholm' },
+        { firstname: 'John', lastname: 'Nickolls' },
+        { firstname: 'Stuart', lastname: 'Oberman' },
+        { firstname: 'John', lastname: 'Montrym' },
+      ],
+      year: 2008,
+      venue: 'IEEE Micro, vol. 28, no. 2',
+      type: 'journal',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'pdf', url: 'https://www.cs.cmu.edu/afs/cs/academic/class/15869-f11/www/readings/lindholm08_tesla.pdf' }, { fileformat: 'link', url: 'https://doi.org/10.1109/MM.2008.31' }] },
+      ],
+    },
+    {
+      key: 'owens2007survey',
+      title: 'A Survey of General-Purpose Computation on Graphics Hardware',
+      authors: [
+        { firstname: 'John D.', lastname: 'Owens' },
+        { firstname: 'David', lastname: 'Luebke' },
+        { firstname: 'Naga', lastname: 'Govindaraju' },
+        { firstname: 'Mark', lastname: 'Harris' },
+        { firstname: 'Jens', lastname: 'Krüger' },
+        { firstname: 'Aaron E.', lastname: 'Lefohn' },
+        { firstname: 'Timothy J.', lastname: 'Purcell' },
+      ],
+      year: 2007,
+      venue: 'Computer Graphics Forum, vol. 26, no. 1',
+      type: 'journal',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'link', url: 'https://doi.org/10.1111/j.1467-8659.2007.01012.x' }] },
+        { resourcename: 'Earlier version (Eurographics 2005 State of the Art Report)', links: [{ fileformat: 'pdf', url: 'https://research.nvidia.com/sites/default/files/pubs/2005-08_A-Survey-of/ASurveyofGeneralPurposeComputationonGraphicsHardware.pdf' }] },
+      ],
+    },
+    {
+      key: 'lattner2004llvm',
+      title: 'LLVM: A Compilation Framework for Lifelong Program Analysis & Transformation',
+      authors: [
+        { firstname: 'Chris', lastname: 'Lattner' },
+        { firstname: 'Vikram', lastname: 'Adve' },
+      ],
+      year: 2004,
+      venue: 'International Symposium on Code Generation and Optimization (CGO)',
+      type: 'conference',
+      resources: [
+        { resourcename: 'Paper', links: [{ fileformat: 'pdf', url: 'https://llvm.org/pubs/2004-01-30-CGO-LLVM.pdf' }, { fileformat: 'link', url: 'https://doi.org/10.1109/CGO.2004.1281665' }] },
+      ],
+    },
+
   ],
 };
