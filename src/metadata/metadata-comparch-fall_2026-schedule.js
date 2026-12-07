@@ -726,16 +726,21 @@ module.exports = {
       days: [
         {
           date: 'Dec 7',
-          video: 'TBA',
+          video: 'https://youtube.com/live/g2WZz_r9Adc',
           lectures: [
-            { title: 'Memory Centric Computing', note: 'guest lecture by Geraldo F. de Oliveira Jr., Huawei Zurich', pptx: 'TBA', pdf: 'TBA'},
+            { 
+              title: 'Memory Centric Computing I', 
+              note: 'guest lecture by Geraldo F. de Oliveira Jr., Huawei Zurich', 
+              pptx: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/geraldo-comparch-fall2026-lecture19-memory-centric-computing-beforelecture.pptx', 
+              pdf: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/geraldo-comparch-fall2026-lecture19-memory-centric-computing-beforelecture.pdf'
+            },
           ],
         },
         {
           date: 'Dec 10',
           video: 'TBA',
           lectures: [
-            {title: 'TBA', pptx: 'TBA', pdf: 'TBA'}
+            {title: 'Memory Centric Computing II', pptx: 'TBA', pdf: 'TBA', note: 'guest lecture by Geraldo F. de Oliveira Jr., Huawei Zurich'}
             // { title: 'GPU Architecture and Predicated Execution', pptx: 'TBA', pdf: 'TBA'},
             // { title: 'On-Chip Networks', pptx: 'TBA', pdf: 'TBA'},
             // { title: 'Interrupts and Polling', pptx: 'TBA', pdf: 'TBA'},  // interrupts covered in L6b
@@ -758,7 +763,7 @@ module.exports = {
           date: 'Dec 14',
           video: 'TBA',
           lectures: [
-            {title: 'TBA', pptx: 'TBA', pdf: 'TBA'}
+            {title: 'Architectures for Health', pptx: 'TBA', pdf: 'TBA', note: 'guest lecture by Nika Mansouri Ghiasi, ETH Zurich'}
             // { title: 'Accelerators, Systolic Arrays', pptx: 'TBA', pdf: 'TBA'},
             // { title: 'Neural Networks and LLM Accelerators', pptx: 'TBA', pdf: 'TBA'},
             // { title: 'Neuromorphic Computation', pptx: 'TBA', pdf: 'TBA'},
