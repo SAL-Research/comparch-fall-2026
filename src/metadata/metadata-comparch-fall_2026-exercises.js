@@ -4,8 +4,14 @@
 
 module.exports = {
   exercises: {
-    intro: 'Past exams for practice, from two courses taught by Prof. Onur Mutlu at ETH Zürich (SAFARI Research Group), which this course draws on: <a href="https://safari.ethz.ch/architecture/fall2025/">Computer Architecture</a> and <a href="https://safari.ethz.ch/ddca/spring2026/">Digital Design and Computer Architecture</a> (DDCA). Coverage differs from this course — use the <a href="index.html#schedule">schedule</a> as the reference for what is in scope.',
+    intro: 'Past exams for practice. The first is this course\'s Fall 2026 midterm exam. The others come from two courses taught by Prof. Onur Mutlu at ETH Zürich (SAFARI Research Group), which this course draws on: <a href="https://safari.ethz.ch/architecture/fall2025/">Computer Architecture</a> and <a href="https://safari.ethz.ch/ddca/spring2026/">Digital Design and Computer Architecture</a> (DDCA). Coverage differs from this course — use the <a href="index.html#schedule">schedule</a> as the reference for what is in scope.',
     sections: [
+      {
+        title: 'CS 423/520 (Bilkent, Fall 2026): Midterm Exam',
+        items: [
+          { label: 'Fall 2026 Midterm Exam', exam: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/exams/midterm-comparch-2026-fall.pdf', solutions: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/exams/midterm-comparch-2026-fall-solution.pdf' },
+        ],
+      },
       {
         title: 'Computer Architecture (ETH Zürich): Midterm Exams',
         items: [
