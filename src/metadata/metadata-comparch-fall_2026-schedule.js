@@ -738,7 +738,7 @@ module.exports = {
         },
         {
           date: 'Dec 10',
-          video: 'TBA',
+          video: 'https://youtube.com/live/iYG7lBawtLQ?feature=share',
           lectures: [
             {title: 'Memory Centric Computing II', pptx: 'TBA', pdf: 'TBA', note: 'guest lecture by Geraldo F. de Oliveira Jr., Huawei Zurich'}
             // { title: 'GPU Architecture and Predicated Execution', pptx: 'TBA', pdf: 'TBA'},
@@ -761,12 +761,14 @@ module.exports = {
       days: [
         {
           date: 'Dec 14',
-          video: 'TBA',
+          video: 'https://youtube.com/live/XEFYw8pSoXg?feature=share',
           lectures: [
-            {title: 'Architectures for Health', pptx: 'TBA', pdf: 'TBA', note: 'guest lecture by Nika Mansouri Ghiasi, ETH Zurich'}
-            // { title: 'Accelerators, Systolic Arrays', pptx: 'TBA', pdf: 'TBA'},
-            // { title: 'Neural Networks and LLM Accelerators', pptx: 'TBA', pdf: 'TBA'},
-            // { title: 'Neuromorphic Computation', pptx: 'TBA', pdf: 'TBA'},
+            {
+              title: 'Architecture for Health', 
+              pptx: 'TBA', 
+              pdf: 'TBA', 
+              note: 'guest lecture by Nika Mansouri Ghiasi, ETH Zurich'
+            }
           ],
           events: [
             { type: 'assigned', hw: 'hw4' },
@@ -776,24 +778,39 @@ module.exports = {
           date: 'Dec 17',
           video: 'TBA',
           lectures: [
-            {title: 'TBA', pptx: 'TBA', pdf: 'TBA'}
-            // { title: 'Architecture Solutions to Bioinformatics Workloads', pptx: 'TBA', pdf: 'TBA'},
-            // { title: 'Graph Accelerators', pptx: 'TBA', pdf: 'TBA'},
-            // { title: 'Agent-based Simulations', pptx: 'TBA', pdf: 'TBA'},
+            {
+              title: 'Graphics Processing Units (GPUs)', 
+              pptx: 'TBA', 
+              pdf: 'TBA'
+            }
           ],
         },
       ],
     },
     {
-      theme: 'Final Exam',
+      theme: 'Wrapping Up',
       days: [
         {
           date: 'Dec 21',
           video: 'TBA',
+          lectures: [
+            {
+              title: 'Agent-Based Models and How to Scale Them', 
+              pptx: 'TBA', 
+              pdf: 'TBA'
+            }
+          ],
           note: 'Review Session',
-          video: 'TBA',
+          
         },
-        { date: 'Dec 24', exam: 'Final Exam' },
+        { 
+          date: 'Dec 24', 
+          note: 'Review Session' 
+        },
+        { 
+          date: 'Dec 26', 
+          exam: 'Final Exam' 
+        },
         {
           date: 'Dec 27',
           video: 'TBA',
