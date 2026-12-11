@@ -731,8 +731,8 @@ module.exports = {
             { 
               title: 'Memory Centric Computing I', 
               note: 'guest lecture by Geraldo F. de Oliveira Jr., Huawei Zurich', 
-              pptx: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/geraldo-comparch-fall2026-lecture19-memory-centric-computing-beforelecture.pptx', 
-              pdf: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/geraldo-comparch-fall2026-lecture19-memory-centric-computing-beforelecture.pdf'
+              pptx: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/geraldo-comparch-fall2026-lecture19-memory-centric-computing-afterlecture.pptx', 
+              pdf: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/geraldo-comparch-fall2026-lecture19-memory-centric-computing-afterlecture.pdf'
             },
           ],
         },
@@ -740,7 +740,17 @@ module.exports = {
           date: 'Dec 10',
           video: 'https://youtube.com/live/iYG7lBawtLQ?feature=share',
           lectures: [
-            {title: 'Memory Centric Computing II', pptx: 'TBA', pdf: 'TBA', note: 'guest lecture by Geraldo F. de Oliveira Jr., Huawei Zurich'}
+            {
+              title: 'Announcements', 
+              pptx: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/giray-comparch-fall2026-lecture20-announcements-beforelecture.pptx', 
+              pdf: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/giray-comparch-fall2026-lecture20-announcements-beforelecture.pdf', 
+            },
+            {
+              title: 'Memory Centric Computing II', 
+              pptx: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/geraldo-comparch-fall2026-lecture20-memory-centric-computing-beforelecture.pptx', 
+              pdf: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/geraldo-comparch-fall2026-lecture20-memory-centric-computing-beforelecture.pdf', 
+              note: 'guest lecture by Geraldo F. de Oliveira Jr., Huawei Zurich'
+            }
             // { title: 'GPU Architecture and Predicated Execution', pptx: 'TBA', pdf: 'TBA'},
             // { title: 'On-Chip Networks', pptx: 'TBA', pdf: 'TBA'},
             // { title: 'Interrupts and Polling', pptx: 'TBA', pdf: 'TBA'},  // interrupts covered in L6b
