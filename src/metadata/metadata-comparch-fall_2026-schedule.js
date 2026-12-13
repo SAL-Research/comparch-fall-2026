@@ -774,10 +774,11 @@ module.exports = {
           video: 'https://youtube.com/live/XEFYw8pSoXg?feature=share',
           lectures: [
             {
-              title: 'Architecture for Health', 
+              title: 'Fast, Efficient, and Low-Cost Computing Systems for Health and Life Sciences', 
               pptx: 'TBA', 
               pdf: 'TBA', 
-              note: 'guest lecture by Nika Mansouri Ghiasi, ETH Zurich'
+              note: 'guest lecture by Nika Mansouri Ghiasi, ETH Zurich',
+              abstract: '<p>Recent biotechnological advances enable high-throughput, low-cost, and accurate generation of biological data. Analyzing this data provides critical insights for precision medicine, urgent clinical settings, early detection of communicable diseases, agriculture, and scientific discovery. However, conventional computing systems cannot keep up with the rate at which this data is generated, and face additional constraints in energy, cost, security, and privacy. As a result, these benefits cannot yet be made broadly accessible across many patients, population-scale healthcare settings, and large geographic regions. My research aims to design fast, efficient, low-cost, secure, and privacy-preserving computing systems that overcome these challenges.</p><p>First, I will provide a broad overview of my research across the computing stack, spanning high-performance algorithms, algorithm-architecture co-designs that exploit the unique characteristics of biological data, data-centric computing systems (in memory and storage) that process data where it resides, and architectures harnessing emerging technologies such as ultra-dense 3D integration.</p><p>Second, I will go deeper into storage-centric system designs for genomic and metagenomic analysis. Despite significant efforts to accelerate (meta)genomic analyses and store (meta)genomic data in compressed form, we identify two major outstanding problems that significantly hurt the performance and efficiency of (meta)genomic analysis: (i) the data movement bottleneck, caused by moving large amounts of low-reuse data out of storage, and (ii) the data preparation bottleneck, where compressed data must be decompressed and formatted before analysis. To address these problems, I will present GenStore, MegIS, and GRAINS, the first in-storage processing systems for genomics, metagenomics, and graph-based (meta)genomics, respectively, and SAGe, an algorithm-architecture co-design for highly compressed storage and high-performance access of (meta)genomic data. These systems significantly (e.g., by one to two orders of magnitude) improve performance, energy efficiency, and cost-effectiveness, enabling (meta)genomic analysis at far greater scale and in a much wider range of settings, from population-scale studies to portable and point-of-care applications.</p><p>I will conclude by discussing future opportunities to extend these techniques to other critical problems in health and life sciences, facilitate the real-world adoption of storage-centric computing (security and privacy, end-to-end system support, and programmability), and harness emerging technologies to enable capabilities that are out of reach today, in health, life sciences, AI/ML, and beyond.</p>'
             }
           ],
           events: [
@@ -822,9 +823,9 @@ module.exports = {
           exam: 'Final Exam' 
         },
         {
-          date: 'Dec 27',
+          date: 'Dec 31',
           video: 'TBA',
-          note: 'Sunday, no lecture (deadline 23:59)',
+          note: 'Thursday, no lecture (deadline 23:59)',
           events: [
             { type: 'due', hw: 'hw4' },
           ],

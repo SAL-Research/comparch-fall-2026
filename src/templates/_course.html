@@ -68,6 +68,7 @@
                                     {{#if (or this.pptx this.pdf this.video)}}
                                     <span class="mat">[{{#if (eq this.pptx "TBA")}}PPTX: TBA{{else}}<a href="{{ this.pptx }}"><i class="fa fa-file-powerpoint"></i> PPTX</a>{{/if}} · {{#if (eq this.pdf "TBA")}}PDF: TBA{{else}}<a href="{{ this.pdf }}"><i class="fa fa-file-pdf"></i> PDF</a>{{/if}}{{#if this.readings_anchor}} · <a href="readings.html?lecture={{ this.readings_anchor }}"><i class="fa fa-book-open"></i> Readings</a>{{/if}}]</span>
                                     {{/if}}{{/if}}
+                                    {{#if this.abstract}}<details class="lecture-abstract"><summary>Abstract</summary>{{{ this.abstract }}}</details>{{/if}}
                                 </li>
                                 {{/each}}
                             </ul>
