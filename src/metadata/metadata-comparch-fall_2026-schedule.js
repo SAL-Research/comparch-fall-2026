@@ -787,12 +787,12 @@ module.exports = {
         },
         {
           date: 'Dec 17',
-          video: 'TBA',
+          video: 'https://youtube.com/live/ijUvTUhdUcs',
           lectures: [
             {
               title: 'Graphics Processing Units (GPUs)', 
-              pptx: 'TBA', 
-              pdf: 'TBA'
+              pptx: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/giray-comparch-2026-fall-l22-trends_gpus_pnms_and_future-before_lecture.pptx', 
+              pdf: 'https://github.com/SAL-Research/comparch-fall-2026/raw/refs/heads/main/assets/slides/giray-comparch-2026-fall-l22-trends_gpus_pnms_and_future-before_lecture.pdf'
             }
           ],
         },
